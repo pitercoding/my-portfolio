@@ -27,7 +27,12 @@ my-portfolio/
 ├── index.html      # Page markup and content
 ├── css/style.css   # Styles and responsive rules
 ├── js/script.js    # Navigation, resume tabs, and carousel
-└── images/         # Project screenshots, icons, and CV
+└── images/
+    ├── favicon/    # Favicons, app icons, and web manifest
+    ├── profile/    # Profile photo
+    ├── projects/   # Project screenshots for the carousel
+    ├── skills/     # Custom skill icons
+    └── piter-gomes-cv.pdf
 ```
 
 ## Running Locally
