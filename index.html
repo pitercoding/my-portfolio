@@ -457,56 +457,6 @@
 
         <div class="portfolio-detail">
           <p class="numb">02</p>
-          <h3>Worklog</h3>
-          <p>
-            Full-stack application for daily activity tracking, allowing employees to register tasks by Program, Team,
-            Language, Activity, and Subactivity with automatic time tracking.
-          </p>
-          <ul class="project-list">
-            <li>
-              Starts a new activity while automatically closing the currently
-              running one.
-            </li>
-            <li>
-              The <strong>Save Day</strong> action finalizes the workday and
-              closes any open activity.
-            </li>
-            <li>
-              Daily history showing activity durations and highlighting the
-              currently running task.
-            </li>
-            <li>
-              Backend business rules ensure only one open activity at a time
-              and one workday per employee per date.
-            </li>
-            <li>
-              Lookup APIs for programs, teams, languages, activities, and
-              dependent subactivities.
-            </li>
-            <li>
-              Global API exception handling with standardized error responses
-              and frontend toast notifications.
-            </li>
-            <li>
-              Responsive and modern UI.
-            </li>
-          </ul>
-          <div class="tech">
-            <p>
-              Java | Spring Boot | PostgreSQL | Angular | TypeScript | SCSS |
-              RxJS
-            </p>
-          </div>
-          <div class="live-github">
-            <a href="https://github.com/pitercoding/worklog" target="_blank" rel="noopener noreferrer"><i
-                class="fa-solid fa-arrow-left"></i><span>Project Page</span></a>
-            <a href="https://github.com/pitercoding/worklog" target="_blank" rel="noopener noreferrer"><i
-                class="fa-brands fa-github"></i><span>GitHub Repository</span></a>
-          </div>
-        </div>
-
-        <div class="portfolio-detail">
-          <p class="numb">03</p>
           <h3>Terminuler</h3>
           <p>
             Full-stack appointment booking system where customers pick a
@@ -554,7 +504,7 @@
         </div>
 
         <div class="portfolio-detail">
-          <p class="numb">04</p>
+          <p class="numb">03</p>
           <h3>Tickordo</h3>
           <p>
             AI-powered support ticket management and triage application that
@@ -603,7 +553,133 @@
         </div>
 
         <div class="portfolio-detail">
+          <p class="numb">04</p>
+          <h3>Cars Management</h3>
+          <p>
+            Full-stack car registry to manage cars, brands, owners, and accessories, with login and role-based access for administrators and standard users.
+          </p>
+          <ul class="project-list">
+            <li>
+              Create, edit, and delete cars, brands, owners, and accessories; a car has a brand, an optional owner, and any number of accessories.
+            </li>
+            <li>
+              JWT authentication with BCrypt, and <strong>Admin</strong> and <strong>Standard User</strong> roles enforced on the server and mirrored in the UI.
+            </li>
+            <li>
+              Business rules in the API: records still in use cannot be deleted, and unique tax IDs, licenses, and usernames.
+            </li>
+            <li>
+              Queries tuned against the N+1 problem, verified by a test that counts SQL statements.
+            </li>
+            <li>
+              Versioned schema with Flyway and Swagger/OpenAPI documentation.
+            </li>
+            <li>
+              Backend (JUnit, real PostgreSQL) and frontend tests, with lint, format check, and build in GitHub Actions.
+            </li>
+            <li>
+              Responsive and accessible UI, with a shared demo account to try it.
+            </li>
+          </ul>
+          <div class="tech">
+            <p>
+              Java | Spring Boot | Spring Security | JWT | PostgreSQL | Flyway | Angular | TypeScript | SCSS | Docker
+            </p>
+          </div>
+          <div class="live-github">
+            <a href="https://cars-management-drab.vercel.app" target="_blank" rel="noopener noreferrer"><i
+                class="fa-solid fa-arrow-left"></i><span>Project Page</span></a>
+            <a href="https://github.com/pitercoding/cars-management" target="_blank" rel="noopener noreferrer"><i
+                class="fa-brands fa-github"></i><span>GitHub Repository</span></a>
+          </div>
+        </div>
+
+        <div class="portfolio-detail">
           <p class="numb">05</p>
+          <h3>Wunderlore</h3>
+          <p>
+            Web app about Tolkien's world where you can browse quotes from the Middle-earth films and play five games about its characters, places, and history, with scores published to a leaderboard. An unofficial fan project.
+          </p>
+          <ul class="project-list">
+            <li>
+              Five games: Lore Challenge (300-question bank), Who Am I?, Where in Middle-earth (map), Which Character Are You?, and Who Said It?.
+            </li>
+            <li>
+              Quotes from The One API, fetched and served through the backend.
+            </li>
+            <li>
+              Leaderboard ranked separately by game and difficulty, stored in PostgreSQL with Flyway migrations.
+            </li>
+            <li>
+              Fair play: the backend keeps the correct answers and reveals them only after you answer.
+            </li>
+            <li>
+              In-memory rate limiting on game creation and leaderboard publishing.
+            </li>
+            <li>
+              Shared JSON contract fixtures check the backend and frontend against the same API shape, with CI on GitHub Actions.
+            </li>
+          </ul>
+          <div class="tech">
+            <p>
+              Java | Spring Boot | Next.js | React | TypeScript | PostgreSQL | Flyway | Docker
+            </p>
+          </div>
+          <div class="live-github">
+            <a href="https://wunderlore.vercel.app/" target="_blank" rel="noopener noreferrer"><i
+                class="fa-solid fa-arrow-left"></i><span>Project Page</span></a>
+            <a href="https://github.com/pitercoding/wunderlore" target="_blank" rel="noopener noreferrer"><i
+                class="fa-brands fa-github"></i><span>GitHub Repository</span></a>
+          </div>
+        </div>
+
+        <div class="portfolio-detail">
+          <p class="numb">06</p>
+          <h3>Worklog</h3>
+          <p>
+            Full-stack application for daily activity tracking, allowing employees to register tasks by Program, Team, Language, Activity, and Subactivity with automatic time tracking.
+          </p>
+          <ul class="project-list">
+            <li>
+              Starting a new activity automatically closes the running one and stores its duration.
+            </li>
+            <li>
+              The <strong>Save Day</strong> action finalizes the workday and locks it until the next date.
+            </li>
+            <li>
+              Daily history with a running timer, a day summary, and the current task highlighted.
+            </li>
+            <li>
+              Business rules enforced in the backend and protected by the database: one open activity at a time and one workday per employee per date.
+            </li>
+            <li>
+              Dependent lookups for programs, teams, languages, activities, and subactivities.
+            </li>
+            <li>
+              Global API exception handling with standardized error responses, plus toast notifications on the frontend.
+            </li>
+            <li>
+              Versioned schema with Flyway, Swagger/OpenAPI documentation, and unit and integration tests (Testcontainers) running in GitHub Actions.
+            </li>
+            <li>
+              Responsive UI: activities are shown as cards on phones.
+            </li>
+          </ul>
+          <div class="tech">
+            <p>
+              Java | Spring Boot | PostgreSQL | Flyway | Angular | TypeScript | SCSS | RxJS | Docker
+            </p>
+          </div>
+          <div class="live-github">
+            <a href="https://worklogtrack.vercel.app" target="_blank" rel="noopener noreferrer"><i
+                class="fa-solid fa-arrow-left"></i><span>Project Page</span></a>
+            <a href="https://github.com/pitercoding/worklog" target="_blank" rel="noopener noreferrer"><i
+                class="fa-brands fa-github"></i><span>GitHub Repository</span></a>
+          </div>
+        </div>
+
+        <div class="portfolio-detail">
+          <p class="numb">07</p>
           <h3>Other Projects</h3>
           <p>
             Additional projects covering AI integration, full-stack CRUD
@@ -619,32 +695,10 @@
                   class="fa-brands fa-github" style="color: #8b4513"></i></a>
             </li>
             <li>
-              <strong>Cars Management</strong> | Java | Spring Boot | Angular |
-              MySQL | JWT
-              <a href="https://github.com/pitercoding/cars-management" target="_blank" rel="noopener noreferrer"><i
-                  class="fa-brands fa-github" style="color: #8b4513"></i></a>
-            </li>
-            <li>
-              <strong>Customer Manager App</strong> | Java | Spring Boot | Angular | PostgreSQL
-              <a href="https://github.com/pitercoding/customer-manager-app" target="_blank"
-                rel="noopener noreferrer"><i class="fa-brands fa-github" style="color: #8b4513"></i></a>
-            </li>
-            <li>
-              <strong>Fitness Tracker</strong> | Java | Spring Boot | Angular | MySQL
-              <a href="https://github.com/pitercoding/fitness-tracker-app" target="_blank" rel="noopener noreferrer"><i
-                  class="fa-brands fa-github" style="color: #8b4513"></i></a>
-            </li>
-            <li>
               <strong>Pizzaria Olivetto</strong> | Next.js | Tailwind CSS |
               Vercel
               <a href="https://github.com/pitercoding/pizzaria-olivetto" target="_blank" rel="noopener noreferrer"><i
                   class="fa-brands fa-github" style="color: #e6b422"></i></a>
-            </li>
-            <li>
-              <strong>Springular AI</strong> | Java | Spring Boot | Angular
-              | Spring AI
-              <a href="https://github.com/pitercoding/springular-ai" target="_blank" rel="noopener noreferrer"><i
-                  class="fa-brands fa-github" style="color: #8b4513"></i></a>
             </li>
             <li>
               <strong>The Terminal Awakens</strong> | Java | Terminal RPG
@@ -659,19 +713,25 @@
         <div class="portfolio-carousel">
           <div class="img-slide">
             <div class="img-item">
-              <img src="\images\mindk-ai.png" alt="MindK AI" />
+              <img src="images/mindk-ai.png" alt="MindK AI" />
             </div>
             <div class="img-item">
-              <img src="\images\worklog.png" alt="Worklog" />
+              <img src="images/terminuler.png" alt="Terminuler" />
             </div>
             <div class="img-item">
-              <img src="\images\terminuler.png" alt="Terminuler" />
+              <img src="images/tickordo.png" alt="Tickordo" />
             </div>
             <div class="img-item">
-              <img src="\images\tickordo.png" alt="Tickordo" />
+              <img src="images/cars-management.png" alt="Cars Management" />
             </div>
             <div class="img-item">
-              <img src="\images\others.jpg" alt="Other Projects" class="align-center" />
+              <img src="images/wunderlore.jpg" alt="Wunderlore" />
+            </div>
+            <div class="img-item">
+              <img src="images/worklog.png" alt="Worklog" />
+            </div>
+            <div class="img-item">
+              <img src="images/others.jpg" alt="Other Projects" class="align-center" />
             </div>
           </div>
         </div>
