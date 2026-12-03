@@ -610,6 +610,55 @@ p {
   /* espaçamento entre itens */
 }
 
+.other-projects {
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+}
+
+.other-projects li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.2rem 0;
+  border-bottom: 0.1rem solid rgba(255, 255, 255, 0.15);
+}
+
+.other-projects .op-info strong {
+  display: block;
+  font-size: 1.8rem;
+}
+
+.other-projects .op-info span {
+  font-size: 1.4rem;
+  color: var(--main-color);
+}
+
+.other-projects .op-links {
+  display: flex;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.other-projects .op-links a {
+  display: inline-flex;
+  padding: 1rem;
+  font-size: 2.2rem;
+  color: var(--white-color);
+  border-radius: 50%;
+  background: var(--second-bg-color);
+  transition: 0.4s;
+}
+
+.other-projects .op-links a:hover {
+  color: var(--main-color);
+}
+
+.other-projects .op-links a .fa-arrow-left {
+  transform: rotate(135deg);
+}
+
 .portfolio-box .numb {
   font-size: 8rem;
   -webkit-text-stroke: 2px var(--white-color);
