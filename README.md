@@ -49,7 +49,7 @@ Then open `http://localhost:8000`.
 
 ## Author
 
-**Piter Gomes** — Computer Science Student (7th Semester) and Full-Stack Developer
+**Piter Gomes** — Computer Science Student and Full-Stack Developer
 
 [Email](mailto:piterg.bio@gmail.com) | [LinkedIn](https://www.linkedin.com/in/piter-gomes-4a39281a1/) | [GitHub](https://github.com/pitercoding)
 
