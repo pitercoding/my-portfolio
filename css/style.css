@@ -630,6 +630,12 @@ p {
   font-size: 1.8rem;
 }
 
+.other-projects .op-info small {
+  display: block;
+  font-size: 1.4rem;
+  line-height: 1.6;
+}
+
 .other-projects .op-info span {
   font-size: 1.4rem;
   color: var(--main-color);
@@ -758,9 +764,14 @@ p {
   /* alinhado ao topo para manter o cabeçalho/nav visível em screenshots de apps */
 }
 
+.portfolio-carousel .img-item a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .portfolio-carousel .img-item img.align-center {
   object-position: center;
-  /* usado por imagens simétricas (ex.: ilustrações) que não têm um "topo" mais importante */
 }
 
 .portfolio-box .navigation {

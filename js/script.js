@@ -83,6 +83,12 @@ const activePortfolio = () => {
     // Activate portfolio details
     portfolioDetails.forEach(detail => detail.classList.remove('active'));
     portfolioDetails[index].classList.add('active');
+
+    // Only the visible image link can be reached with the Tab key
+    imgSlide.querySelectorAll('.img-item').forEach((item, i) => {
+        const link = item.querySelector('a');
+        if (link) link.tabIndex = i === index ? 0 : -1;
+    });
 };
 
 // Arrow right click
